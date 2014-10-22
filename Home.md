@@ -3,7 +3,7 @@
 ## Adventure Composer
 
 * The Adventure (World)
-* Chapters
+* [[Chapters]]
 * Scenes
   - Walk Zones and obstacles
 * Actors
