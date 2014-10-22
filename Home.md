@@ -2,17 +2,17 @@
 
 ## Adventure Composer
 
-* World
+* The Adventure (World)
 * Chapters
 * Scenes
   - Walk Zones and obstacles
 * Actors
-* Verbs
-* Sprites/Animations
-  - Atlas Renderer
-  - Image Renderer
-  - Spine Renderer
-  - 3D renderer
+  * Sprites/Animations
+    - Atlas Renderer
+    - Image Renderer
+    - Spine Renderer
+    - 3D renderer
+  * Dialogs
 * Verbs and Actions
 * Sounds
 
