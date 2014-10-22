@@ -7,12 +7,13 @@
 * Scenes
   - Walk Zones and obstacles
 * Actors
-  * Sprites/Animations
-    - Atlas Renderer
-    - Image Renderer
-    - Spine Renderer
-    - 3D renderer
-  * Dialogs
+* Sprites/Animations
+  - Atlas Renderer
+  - Image Renderer
+  - Spine Renderer
+  - 3D renderer
+  - Stand, Walking and Speak animations
+* Dialogs
 * Verbs and Actions
 * Sounds
 
