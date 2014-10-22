@@ -18,3 +18,9 @@
 * Sounds
 
 ## Blade Engine
+
+* Customize UI
+* Creating custom actions
+* Testing the adventure
+  * The **test** verb
+  * Recording and playing games
