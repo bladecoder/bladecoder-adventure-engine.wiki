@@ -7,7 +7,7 @@
 * Scenes
   - Walk Zones and obstacles
 * Actors
-* Sprites/Animations
+* [[Animations]]
   - Atlas Renderer
   - Image Renderer
   - Spine Renderer
