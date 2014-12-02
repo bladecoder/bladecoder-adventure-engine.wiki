@@ -20,9 +20,7 @@ Images are in the **images** folder inside the project *asset* folder.
 
 This is the best method to do tradicional frame by frame animation. All animation frames are packed in a texture atlas.
 
-In this link <https://github.com/libgdx/libgdx/wiki/Texture-packer> you can find how to create an texture atlas.
-
-Atlases can be created inside the Adventure Composer using the Atlas button.
+In this link <https://github.com/libgdx/libgdx/wiki/Texture-packer> you can find how to create an texture atlas. Atlases can be created inside the **Adventure Composer** using the Atlas button.
 
 Atlases are in the **atlases** folder inside the project *asset* folder.
 
@@ -36,7 +34,7 @@ More information about purchasing and using Spine can be found in <http://es.eso
 
 Spine files are in the **spine** folder inside the project *asset* folder. Atlases used by the spine animations are in the **atlases** folder.
 
-An project example using Spine can be found in the [Adventure Test Spine](https://github.com/bladecoder/bladecoder-adventure-tests/tree/master/adventure-test-spine).
+A project example using Spine can be found in the [Adventure Test Spine](https://github.com/bladecoder/bladecoder-adventure-tests/tree/master/adventure-test-spine).
 
 ## 3D renderer
 
@@ -46,9 +44,9 @@ The Blade Engine supports 3D character animation. 3D objects will be integrated 
 
 There are some special animations used by characters in the Blade Engine:
 
-+ **Stand Animation:** Is the animation used when the player is in the idle pose. The name for this animation must be **stand**.
-+ **Walk Animation:** Is the animation used when a character walks. The name for this animation must be **walk**.
-+ **Talk Animation:** Is the default animation used when a character talks. The name for this animation must be **talk**.
++ **Stand Animation:** Is the animation used when the player is in the idle pose. The name/id for this animation must be **stand**.
++ **Walk Animation:** Is the animation used when a character walks. The name/id for this animation must be **walk**.
++ **Talk Animation:** Is the default animation used when a character talks. The name/id for this animation must be **talk**.
 
 These special animations can have a direction suffix in the name. The suffixes allowed are:
 
@@ -63,7 +61,7 @@ These special animations can have a direction suffix in the name. The suffixes a
 
 You can create animations only for the right side and the left animations flipped will be used. Also works for the left.
 
-You can have a basic player setup with only this animations:
+You can have a basic player setup with this animations only:
 
 + stand.left
 + walk.left
