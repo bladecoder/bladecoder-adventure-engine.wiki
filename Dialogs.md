@@ -1,0 +1,1 @@
+[[images/dialogs.png]]
