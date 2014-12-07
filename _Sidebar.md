@@ -2,18 +2,26 @@
 
 ## Adventure Composer
 
-* The Adventure (World)
+* [[The Adventure]]
 * [[Chapters]]
-* Scenes
+* [[Scenes]]
   - Walk Zones and obstacles
-* Actors
-  * [[Animations]]
-    - Atlas Renderer
-    - Image Renderer
-    - Spine Renderer
-    - 3D renderer
-  * Dialogs
-* Verbs and Actions
-* Sounds
+* [[Actors]]
+* [[Animations]]
+  - No renderer
+  - Image renderer
+  - Atlas renderer
+  - Spine renderer
+  - 3D renderer
+  - Stand, Walking and Speak animations
+* [[Dialogs]]
+* [[Verbs and Actions]]
+* [[Sounds]]
 
 ## Blade Engine
+
+* Customizing the game UI
+* Creating custom actions
+* Testing the adventure
+  * The **test** verb
+  * Recording and playing games
