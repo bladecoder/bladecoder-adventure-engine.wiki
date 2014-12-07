@@ -19,5 +19,11 @@
 + **pickup**
 + **talkto**
 + **use**
++ **leave**
+
+### Custom verbs
 
 ## Actions
+
+### The *RunVerb* action
+### Custom actions
