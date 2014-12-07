@@ -8,9 +8,10 @@
   - Walk Zones and obstacles
 * [[Actors]]
 * [[Animations]]
-  - Atlas Renderer
-  - Image Renderer
-  - Spine Renderer
+  - No renderer
+  - Image renderer
+  - Atlas renderer
+  - Spine renderer
   - 3D renderer
   - Stand, Walking and Speak animations
 * [[Dialogs]]
