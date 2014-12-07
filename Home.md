@@ -4,18 +4,18 @@
 
 * The Adventure (World)
 * [[Chapters]]
-* Scenes
+* [[Scenes]]
   - Walk Zones and obstacles
-* Actors
+* [[Actors]]
 * [[Animations]]
   - Atlas Renderer
   - Image Renderer
   - Spine Renderer
   - 3D renderer
   - Stand, Walking and Speak animations
-* Dialogs
-* Verbs and Actions
-* Sounds
+* [[Dialogs]]
+* [[Verbs and Actions]]
+* [[Sounds]]
 
 ## Blade Engine
 
