@@ -2,7 +2,7 @@
 
 ## Adventure Composer
 
-* The Adventure (World)
+* [[The Adventure]]
 * [[Chapters]]
 * [[Scenes]]
   - Walk Zones and obstacles
@@ -19,7 +19,7 @@
 
 ## Blade Engine
 
-* Customize UI
+* Customizing the game UI
 * Creating custom actions
 * Testing the adventure
   * The **test** verb
