@@ -25,3 +25,4 @@
 * Testing the adventure
   * The **test** verb
   * Recording and playing games
+* I18N and text translations
