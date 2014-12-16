@@ -1,4 +1,4 @@
-To understand the structure of one adventure game in the *Adventure Composer* we need to know some of the basis concepts:
+In order to understand the structure of an adventure game in the *Adventure Composer* we need to know some of the basis concepts:
 
 + An **Adventure Game** is composed by one or more chapters. 
 + **Chapters** are composed by scenes. 
