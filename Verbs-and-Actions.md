@@ -25,6 +25,8 @@ The default verbs are executed when an actor verb is called and the verb is not 
 + **talkto** is executed when the talk option is clicked.
 + **use** is executed when an inventory item is dragged over other item or actor. An actor can have several use verbs defined with differents **target** attributes.
 + **leave** is executed when clicked the leave option.
++ **enter** is executed when the player enters inside the bounding box of the actor.
++ **exit** is executed when the player exits the bounding box of the actor.
 
 ### Custom verbs
 
