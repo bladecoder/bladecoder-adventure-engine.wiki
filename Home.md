@@ -1,6 +1,12 @@
 # Table of Contents
 
-## Adventure Composer
+The Adventure Blade Engine is a Framework to create adventure games. The Adventure Game Engine is composed by the Adventure Composer (editor) and the Blade Engine (engine).
+
+## The Adventure Composer
+
+The Aventure Composer is a full featured editor to create adventure games. You can create games that runs in Desktop (Windows, Linux, MacOS), Android and IOS with minimal effort.
+
+The Adventure Composer will create a game based in the [LibGdx](http://libgdx.badlogicgames.com/) framework.
 
 * [[The Adventure]]
   - Project structure
@@ -24,11 +30,17 @@
   - Control actions
 * [[Sounds]]
 
-## Blade Engine
+## The Blade Engine
 
-* Customizing the game UI
+The Blade Engine is the engine that runs the adventure game.
+
+* [[Customizing the game UI]]
+  - Changing the UI Icons
+  - Customizing the Inventory
+  - Customizing the Game Screens
 * Creating custom actions
 * Testing the adventure
   * The **test** verb
   * Recording and playing games
+  * The Tester Bot
 * I18N and text translations
