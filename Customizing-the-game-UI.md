@@ -4,6 +4,8 @@ The UI for the adventure games created with the *Composer* can be fully customiz
 - The images are in the ui atlas inside 'assets/ui/1' folder. 
 - The libgdx skin for the interface is defined in 'assets/ui/ui.json' file.
 
+More info about creating .json skin files for LibGDX can be found [here](https://github.com/libgdx/libgdx/wiki/Skin#skin-json).
+
 ## Easy way for changing the UI Icons
 
 The images of the ui atlas can be replaced for changing the UI icons. The raw images used to generate the ui atlas can be found in the test projects (IMAGES-RAW/ui) and can be used to regenerate the atlas changing the needed images.
@@ -27,10 +29,17 @@ Tree properties define the inventory appearance:
 - **itemBackground**: The background for each item.
 - **menuButtonStyle**: The style for the menu button. The style must exist in the image button style section.
 
-## Customizing the dialog selection interface
+## Customizing the dialog interface
 
 The appearance for the dialog ui is defined in the *ui.json* skin file inside the *com.bladecoder.engine.ui.DialogUI$DialogUIStyle* section.
 
+These properties can be defined:
+background: black08, font: dialog-font, fontColor: white, overFontColor: light-grey
+
+- **font**: The font used for the texts.
+- **fontColor**: The font color.
+- **overFontColor**: The font color when the cursor is over the text.
+- **background**: The background image/drawable.
 
 ## Customizing the texts
 
