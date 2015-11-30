@@ -39,8 +39,8 @@ The Blade Engine is the engine that runs the adventure game.
   - Customizing the Inventory
   - Customizing the Game Screens
 * Creating custom actions
-* Testing the adventure
+* [[Testing the adventure]]
   * The **test** verb
   * Recording and playing games
   * The Tester Bot
-* I18N and text translations
+* [[I18N and text translations]]
