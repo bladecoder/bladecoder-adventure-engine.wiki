@@ -1,8 +1,8 @@
-Each Actor can have several animations. Just one animation is showed at once.
+**Sprite** or **Character** actors can have several animations or sprites. Just one animation is showed at once for the object.
 
 [[images/animations1.png]]
 
-As shown in the next image. When creating an actor, the 'type' field is used to choose the renderer for the animation.
+As shown in the next image. When creating an actor, the 'renderer' field is used to choose the renderer for the animation.
 
 [[images/animations2.png]]
 
@@ -15,6 +15,17 @@ Images must be located in the **images** folder inside the project *asset* folde
 ## Atlas Renderer
 
 This is the best method for making traditional frame by frame animation. All animation frames are packed in a texture atlas.
+
+An atlas can have multiple animations or still images. 
+
+A sequence of pngs can be packed in an atlas to create animations. For animations, the name of the image sequence must be like that:
+
+name_00.png
+name_01.png
+name_02.png
+....
+
+Still images have no restriction in his name.
 
 In this link <https://github.com/libgdx/libgdx/wiki/Texture-packer> you can find how to create an texture atlas. Atlases can be created inside the **Adventure Composer** using the Atlas button.
 
@@ -40,7 +51,7 @@ The Blade Engine supports 3D character animation. 3D objects will be integrated 
 
 There are some special animations used by characters in the Blade Engine:
 
-+ **Stand Animation:** Is the animation used when the player is in the idle pose. The name/id for this animation must be **stand**.
++ **Stand Animation:** Is the animation used when a charactor or the player is in the idle pose. The name/id for this animation must be **stand**.
 + **Walk Animation:** Is the animation used when a character walks. The name/id for this animation must be **walk**.
 + **Talk Animation:** Is the default animation used when a character talks. The name/id for this animation must be **talk**.
 
