@@ -6,9 +6,9 @@ Game From Scratch has a review showing all the editor features here:
 A forum has been created to share ideas and question with the community:
 <https://groups.google.com/forum/#!forum/bladecoder-adventure-engine>
 
-## The Adventure Composer
+## The Adventure Editor
 
-The Aventure Composer is a full featured editor to create adventure games. You can create games that runs in Desktop (Windows, Linux, MacOS), Android and IOS with minimal effort.
+The Aventure Editor is a full featured editor to create adventure games. You can create games that runs in Desktop (Windows, Linux, MacOS), Android and IOS with minimal effort.
 
 The Adventure Composer will create a game based in the [LibGdx](http://libgdx.badlogicgames.com/) framework.
 
