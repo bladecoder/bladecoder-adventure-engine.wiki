@@ -1,6 +1,4 @@
-# Table of Contents
-
-The Adventure Blade Engine is a Framework to create adventure games. The Adventure Game Engine is composed by the Adventure Composer (editor) and the Blade Engine (engine).
+The **Adventure Blade Engine** is a Framework to create adventure games. The Adventure Game Engine is composed by the Adventure Composer (editor) and the Blade Engine (engine).
 
 ## The Adventure Composer
 
