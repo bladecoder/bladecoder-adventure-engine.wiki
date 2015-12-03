@@ -1,6 +1,6 @@
 # Table of Contents
 
-## Adventure Composer
+## Adventure Editor
 
 * [[The Adventure]]
   - Project structure
