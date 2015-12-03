@@ -52,4 +52,4 @@ The Blade Engine is the engine that runs the adventure game.
   * Recording and playing games
   * The Tester Bot
 * [[I18N and text translations]]
->>>>>>> b25f4b28b4a207de27a4aaeecf92a838c433979c
+
