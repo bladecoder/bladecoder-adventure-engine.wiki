@@ -22,8 +22,12 @@ The Adventure Composer will create a game based in the [LibGdx](http://libgdx.ba
   - Walk Zones and obstacles
   - Scene music
 * [[Actors]]
+  - Background Actors
+  - Sprite Actors
+  - Character Actors
+  - Obstacle Actors
+  - Anchor Actors
 * [[Animations]]
-  - No renderer
   - Image renderer
   - Atlas renderer
   - Spine renderer
@@ -42,7 +46,7 @@ The Blade Engine is the engine that runs the adventure game.
   - Changing the UI Icons
   - Customizing the Inventory
   - Customizing the Game Screens
-* Creating custom actions
+* [[Creating custom actions]]
 * [[Testing the adventure]]
   * The **test** verb
   * Recording and playing games

@@ -6,13 +6,9 @@ As shown in the next image. When creating an actor, the 'type' field is used to 
 
 [[images/animations2.png]]
 
-## No Renderer
-
-This renderer must be chosen when the actor is an interactive spot. The actor will not be visible and no animations can be assigned to this actor.
-
 ## Image Renderer
 
-This type of animations are still images, **.png** or **.jpg** formats are supported. 
+This type of animations are still images, **.png** or **.jpg** formats are supported.
 
 Images must be located in the **images** folder inside the project *asset* folder.
 
@@ -28,7 +24,7 @@ All actors and animations in [The Goddess Robbery](https://github.com/bladecoder
 
 ## Spine Renderer
 
-Spine is a proprietary tool to create skeletal based animations. The Blade Engine supports animations created with Spine. When creating a project you can select to include the spine support, to use Spine animations, you must have a Spine License. 
+Spine is a proprietary tool to create skeletal based animations. The Blade Engine supports animations created with Spine. When creating a project you can select to include the spine support, to use Spine animations, you must have a Spine License.
 
 More information about purchasing and using Spine can be found in <http://es.esotericsoftware.com/>
 
@@ -83,7 +79,3 @@ And for 8 direction movement, we can add the rest of animations:
 + talk.backleft
 
 All animations will be automatically flipped when the player is facing the right side.
-
-
-
- 
