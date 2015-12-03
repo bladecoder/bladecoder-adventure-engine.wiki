@@ -2,27 +2,27 @@ Each Actor can have several animations. Just one animation is showed at once.
 
 [[images/animations1.png]]
 
-As shown in the next image. When creating an actor, the type field is used to choose the renderer for the animation.
+As shown in the next image. When creating an actor, the 'type' field is used to choose the renderer for the animation.
 
 [[images/animations2.png]]
 
 ## No Renderer
 
-This renderer must be choosen when the actor is an interactive spot. The actor will not be visible and no animations can be asigned to this actor.
+This renderer must be chosen when the actor is an interactive spot. The actor will not be visible and no animations can be assigned to this actor.
 
 ## Image Renderer
 
 This type of animations are still images, **.png** or **.jpg** formats are supported. 
 
-Images are in the **images** folder inside the project *asset* folder.
+Images must be located in the **images** folder inside the project *asset* folder.
 
 ## Atlas Renderer
 
-This is the best method to do tradicional frame by frame animation. All animation frames are packed in a texture atlas.
+This is the best method for making traditional frame by frame animation. All animation frames are packed in a texture atlas.
 
 In this link <https://github.com/libgdx/libgdx/wiki/Texture-packer> you can find how to create an texture atlas. Atlases can be created inside the **Adventure Composer** using the Atlas button.
 
-Atlases are in the **atlases** folder inside the project *asset* folder.
+Atlases are located in the **atlases** folder inside the project *asset* folder.
 
 All actors and animations in [The Goddess Robbery](https://github.com/bladecoder/bladecoder-adventure-tests/tree/master/venus) game use atlases.
 
@@ -59,7 +59,7 @@ These special animations can have a direction suffix in the name. The suffixes a
 + .backleft
 + .backright
 
-You can create animations only for the right side and the left animations flipped will be used. Also works for the left.
+You can create animations only for the right side and the left animations will be automatically created flipping the right side animations. Also works for the left side.
 
 You can have a basic player setup with this animations only:
 
@@ -82,7 +82,7 @@ And for 8 direction movement, we can add the rest of animations:
 + talk.frontleft
 + talk.backleft
 
-All animations will be flipped automatically when the player is facing the right side.
+All animations will be automatically flipped when the player is facing the right side.
 
 
 

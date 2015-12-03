@@ -1,5 +1,11 @@
 The **Adventure Blade Engine** is a Framework to create adventure games. The Adventure Game Engine is composed by the Adventure Composer (editor) and the Blade Engine (engine).
 
+Game From Scratch has a review showing all the editor features here:
+<http://www.gamefromscratch.com/post/2015/11/30/A-Closer-Look-At-The-Bladecoder-Adventure-Engine.aspx>
+
+A forum has been created to share ideas and question with the community:
+<https://groups.google.com/forum/#!forum/bladecoder-adventure-engine>
+
 ## The Adventure Composer
 
 The Aventure Composer is a full featured editor to create adventure games. You can create games that runs in Desktop (Windows, Linux, MacOS), Android and IOS with minimal effort.
@@ -37,8 +43,9 @@ The Blade Engine is the engine that runs the adventure game.
   - Customizing the Inventory
   - Customizing the Game Screens
 * Creating custom actions
-* Testing the adventure
+* [[Testing the adventure]]
   * The **test** verb
   * Recording and playing games
   * The Tester Bot
-* I18N and text translations
+* [[I18N and text translations]]
+>>>>>>> b25f4b28b4a207de27a4aaeecf92a838c433979c
