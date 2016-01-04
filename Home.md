@@ -6,6 +6,11 @@ Game From Scratch has a review showing all the editor features here:
 A forum has been created to share ideas and question with the community:
 <https://groups.google.com/forum/#!forum/bladecoder-adventure-engine>
 
+## Video Tutorials
+
++ [Part 1: Blade Engine Tutorials - Creating the first scene](https://youtu.be/u8hDIfZF9uM)
++ [Part 2: Blade Engine Tutorials - Atlas Animations](https://youtu.be/baEhkxoSEOk)
+
 ## The Adventure Editor
 
 The Aventure Editor is a full featured editor to create adventure games. You can create games that runs in Desktop (Windows, Linux, MacOS), Android and IOS with minimal effort.
