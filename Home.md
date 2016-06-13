@@ -11,6 +11,10 @@ A forum has been created to share ideas and question with the community:
 + [Part 1: Blade Engine Tutorials - Creating the first scene](https://youtu.be/u8hDIfZF9uM)
 + [Part 2: Blade Engine Tutorials - Atlas Animations](https://youtu.be/baEhkxoSEOk)
 
+## Tutorials
+
++ [[Starting with Blade Engine Tutorial 1]] by *Patricio Land*.
+
 ## The Adventure Editor
 
 The Aventure Editor is a full featured editor to create adventure games. You can create games that runs in Desktop (Windows, Linux, MacOS), Android and IOS with minimal effort.
@@ -57,4 +61,3 @@ The Blade Engine is the engine that runs the adventure game.
   * Recording and playing games
   * The Tester Bot
 * [[I18N and text translations]]
-
