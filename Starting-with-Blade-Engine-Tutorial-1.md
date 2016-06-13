@@ -1,5 +1,5 @@
 # Starting with Blade Engine Tutorials – Part 1
-*tutorial created by (Patricio Land)[https://twitter.com/land_patricio]*
+*tutorial created by [Patricio Land](https://twitter.com/land_patricio)*
 
 ## Setting up the project
 
