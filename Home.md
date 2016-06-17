@@ -14,6 +14,7 @@ A forum has been created to share ideas and question with the community:
 ## Tutorials
 
 + [[Starting with Blade Engine Tutorial 1]] by *Patricio Land*.
++ [[Starting with Blade Engine Tutorial 2]] by *Patricio Land*.
 
 ## The Adventure Editor
 
