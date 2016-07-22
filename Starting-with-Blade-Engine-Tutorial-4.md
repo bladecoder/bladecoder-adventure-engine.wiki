@@ -4,7 +4,7 @@
 Previous tutorials:
 + *[Read the Part 1](Starting-with-Blade-Engine-Tutorial-1)*
 + *[Read the Part 2](Starting-with-Blade-Engine-Tutorial-2)*
-+ *[Read the Part 2](Starting-with-Blade-Engine-Tutorial-3)*
++ *[Read the Part 3](Starting-with-Blade-Engine-Tutorial-3)*
 
 *You can download the full project created in this tutorial from [here](Tutorial 4/tutorial4.zip).*
 

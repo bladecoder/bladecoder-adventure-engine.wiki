@@ -1,8 +1,9 @@
 # Starting with Blade Engine Tutorials – Part 3
 *tutorial created by [Patricio Land](https://twitter.com/land_patricio)*
 
-*[>Read the Part 1<](Starting-with-Blade-Engine-Tutorial-1)*
-*[>Read the Part 2<](Starting-with-Blade-Engine-Tutorial-2)*
+Previous tutorials:
++ *[Read the Part 1](Starting-with-Blade-Engine-Tutorial-1)*
++ *[Read the Part 2](Starting-with-Blade-Engine-Tutorial-2)*
 
 *You can download the full project created in this tutorial from [here](Tutorial 3/tutorial3.zip).*
 
