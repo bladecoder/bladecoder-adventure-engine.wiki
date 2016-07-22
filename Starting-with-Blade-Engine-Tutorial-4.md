@@ -33,7 +33,7 @@ For this chapter, we’re creating a first scene by the name of **'01'**, with t
 
 Now it’s time to add some items inside the room. The most obvious is going to be our actor character, our player. For this actor we’re using the animations from the **Player Atlas** you created before.
 
-Set a **scale factor** of '1' for it, a **zindex** of '2', and a  **walking speed** of '600'. Also don’t forget to stablished a walk zone, set the P icon next to the Player and select the **stand.left** as the 'init' animation for him.
+Set a **scale factor** of '1' for it, a **zindex** of '2', and a  **walking speed** of '600'. Also don’t forget to established a walk zone, set the P icon next to the Player and select the **stand.left** as the 'init' animation for him.
 
 Save and Test. Our character should be able to move around the room inside the designed walking zone.
 
@@ -75,7 +75,7 @@ Now move the pointer closer to the Spider actor and hit the Left Mouse Button. A
 
 ![](Tutorial 4/images/image_10.png)
 
-The first action -clicking the LMB- corresponds to the verb Pickup and the second -clicking RMB- to the Lookat verb. As you may know, in a classic Point & Click adventure we make our way interacting with objects, examining them, using them, placing or combining them into our inventory and many, many other actions designed in order to solve the puzzles.
+The first action -clicking the LMB- corresponds to the verb **Pickup** and the second -clicking RMB- to the **Lookat** verb. As you may know, in a classic Point & Click adventure we make our way interacting with objects, examining them, using them, placing or combining them into our inventory and many, many other actions designed in order to solve the puzzles.
 
 Keep in mind that Pick and Look are the most common actions, but you can develop as many commands as you need. In fact, those two verbs are so essentials that are already set by default with associated standard messages.
 
@@ -101,9 +101,9 @@ Hit the plus icon and a new window will pop. This is the Create Object window, a
 ![](Tutorial 4/images/image_12.png)
 
 From the list select the **lookat** verb ID and leave the two other fields unchanged.
-Short after that, the Lookat element will show in a new list of commands. Notice that there´s an associated icon (the eye) to it.
+Short after that, the **Lookat** element will show in a new list of commands. Notice that there´s an associated icon (the eye) to it.
 
-Now we need to add actions to this verb in order to personalise it. Hit the little pencil button (from the second half of the menu) and in the new window choose the action **Say**.
+Now we need to add actions to this verb in order to personalize it. Hit the little pencil button (from the second half of the menu) and in the new window choose the action **Say**.
 
 This will allow us to make the current actor player say something about the object, so also set the Actor field to **$PLAYER** (remember that with this engine we can have several actor players in the same scene, each one will be identified with it´s own name but a fast way to identify the current player actor is to use the $PLAYER option).
 
@@ -118,7 +118,7 @@ Test the scene, move the pointer over the tennis ball and click the RMB to perfo
 ![](Tutorial 4/images/image_13.png)
 
 
-Now we can proceed to complete the **Pickup** verb in the same fashion as we did with Lookat.
+Now we can proceed to complete the **Pickup** verb in the same fashion as we did with **Lookat**.
 
 Select the 'ball' actor in the left menu, add a Pickup verb and edit it to put the text ´Just what i was looking for!´ on it. Notice the little hand icon next to the verb.
 
@@ -132,7 +132,7 @@ Before adding more complex stuff let´s see another approach to this method.
 
 ## Seeing is believing
 
-Having to do this kind of blind navigation with the mouse buttons it´s not for everyone. Even worst, it will be inconvenient for touch devices as tablets or smartphones.
+Having to do this kind of blind navigation with the mouse buttons it´s not for everyone. Even worst, it will be inconvenient for touch devices as tablets or smart phones.
 
 Good news are that we have a full set of options to choose from. Go to the right side of the editor and select the **Game Props** button and check the **Ui_mode** element.
 Right now is set to **TWO_BUTTONS**, change it to the **PIE** option.
@@ -142,7 +142,7 @@ Right now is set to **TWO_BUTTONS**, change it to the **PIE** option.
 ![](Tutorial 4/images/image_16.png)
 
 
-Run again the scene. Right or Left click over the ball and see what happens! Now each action is shown as an icon (the eye for the Lookat and the hand for the Pickup). Nice, isn´t it. And the better part is that you can even change the image for those icons to suit your needs. What a delight of engine!
+Run again the scene. Right or Left click over the ball and see what happens! Now each action is shown as an icon (the eye for the **Lookat** and the hand for the Pickup). Nice, isn´t it. And the better part is that you can even change the image for those icons to suit your needs. What a delight of engine!
 
 
 ![](Tutorial 4/images/image_17.png)
@@ -150,7 +150,7 @@ Run again the scene. Right or Left click over the ball and see what happens! Now
 
 The try to click on each icon and check how they work.
 
-For the most part, the Lookat verb is almost complete, but we must add more love to the **Pickup** action.
+For the most part, the **Lookat** verb is almost complete, but we must add more love to the **Pickup** action.
 
 First of all the player must go near the object he wants to put into his pocket. So let´s make the player move towards the ball.
 
@@ -164,11 +164,11 @@ After that, add a new action with the plus button. This time choose Animation fr
 
 ![](Tutorial 4/images/image_20.png)
 
-As you can see the pick-up animation we had ready in the altas for our character actor will be fired up when it reaches the ball.
+As you can see the pick-up animation we had ready in the atlas for our character actor will be fired up when it reaches the ball.
 
 Let´s check if this works.
 
-Run one more time the secene. Click on the ball and then click on the Pickup icon. The player will say his line, then walk to the ball, and finally move down to reach the green sphere.
+Run one more time the scene. Click on the ball and then click on the Pickup icon. The player will say his line, then walk to the ball, and finally move down to reach the green sphere.
 
 The only thing is…the ball stays put on the floor!
 
