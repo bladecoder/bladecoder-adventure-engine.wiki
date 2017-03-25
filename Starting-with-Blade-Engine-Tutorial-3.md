@@ -22,7 +22,7 @@ First things first, download the complete set of images for this tutorial from t
 
 Then create a new project for this tutorial and call it **Moonlightning**. We’re going to use a large background this time, so add an atlas, name it beach_background and use the **beach_large_background.jpg** image from the files supplied.
 
-![](Tutorial 3/images/image_1.png)
+![Tutorial 3/images/image_1.png](https://github.com/bladecoder/bladecoder-adventure-engine/Tutorial 3/images/image_1.png)
 
 When creating large images keep in mind that in mobile games every byte of free memory counts, so render them using a good compression ratio, and play with the exporting settings of your painting program until you get a decent quality image as small as possible in file size.
 Now we need to put the background image in place, create a new scene, create one atlas for the background and check your settings against the following image. Then hit OK to proceed.
