@@ -23,7 +23,7 @@ Then create two separate Atlas, one called **Room** (put all the files from the 
 
 *If you’re unsure about how to proceed check out our first three tutorials and come back-*
 
-![](Tutorial 4/images/image_1.png)
+![](Tutorial%204/images/image_1.png)
 
 For this chapter, we’re creating a first scene by the name of **'01'**, with the room background on it, as shown:
 
