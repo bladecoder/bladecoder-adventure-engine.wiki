@@ -93,7 +93,7 @@ This method has been created to have all the inventory items in memory all the t
 
 Having a separate Inventory Atlas is a handy way yo be able to recall every item in the game no matters the scene in play. This is also an effective way to save memory in mobile devices…so we strong suggest to adopt it.
 
-So, create a new Inventory atlas from the Atlas button at the top of the editor and put the **ball.png** image on it (you will find this image in the tutorial_5_sprites file from [here](Tutorial 5/tutorial_5_sprites.zip).
+So, create a new Inventory atlas from the Atlas button at the top of the editor and put the **ball.png** image on it (you will find this image in the tutorial_5_sprites file from ![here](Tutorial 5/tutorial_5_sprites.zip).
 
 
 ![](Tutorial%205/images/image_7B.png)
