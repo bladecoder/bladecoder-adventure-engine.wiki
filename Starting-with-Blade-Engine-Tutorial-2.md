@@ -3,7 +3,7 @@
 
 *[>Read the Part 1<](Starting-with-Blade-Engine-Tutorial-1)*
 
-*You can download the full project created in this tutorial from* [here](Tutorial 2/tutorial2.zip).
+*You can download the full project created in this tutorial from* [here2](Tutorial 2/tutorial2.zip).
 
 --
 
