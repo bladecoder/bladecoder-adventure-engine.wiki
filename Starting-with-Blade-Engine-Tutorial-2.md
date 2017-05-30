@@ -44,7 +44,7 @@ And for the eight direction movement, we can add those ones:
 + talk.backleft
 
 
-So, to make this tutorial easier to follow you can download the basic left setup animations for our character from [here](Tutorial 2/Animations.zip).
+So, to make this tutorial easier to follow you can download the basic left setup animations for our character from [here](Tutorial%202/Animations.zip).
 
 Each animation cycle is composed of several *.png* images. You can use as much frames as you need. The only condition is to follow the name convention:
 

@@ -6,7 +6,7 @@ Previous tutorials:
 + *[Read the Part 2](Starting-with-Blade-Engine-Tutorial-2)*
 + *[Read the Part 3](Starting-with-Blade-Engine-Tutorial-3)*
 
-*You can download the full project created in this tutorial from [here](Tutorial 4/tutorial4.zip).*
+*You can download the full project created in this tutorial from [here](Tutorial%204/tutorial4.zip).*
 
 --
 ## All about interactions...well..almost!
@@ -15,7 +15,7 @@ In this tutorial we’re going to learn how to make different kinds of interacti
 
 First of all we’re starting a new project. We’re going to call it **tutorial4**, but you can use the name of your choice.
 
-As we need to add some images to this scene, we propose you to download the [following file](Tutorial 4/tut4_images.zip) to continue.
+As we need to add some images to this scene, we propose you to download the [following file](Tutorial%204/tut4_images.zip) to continue.
 
 Inside there’s two folders. One to populate the room we’re creating, the other one contains the animation frames for the actor player.
 

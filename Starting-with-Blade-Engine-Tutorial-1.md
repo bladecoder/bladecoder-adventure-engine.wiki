@@ -29,7 +29,7 @@ will show at the center of the screen.
 
 As you can imagine each scene will be a 'game screen' of  our adventure. For this reason is really convenient to put all the graphic elements of that scene (at least the background image an a few objects) under a new dedicated folder. *Background_01* seems to be a good name for the folder while *Room* will be our large jpeg image, (the most common size for it is 1920 x 1080) and  as we said, we´re also adding two sprites to put some interactive stuff onto it. One .png image for a table and another for a telescope.
 
-*Note that you can download all those files from [here](Tutorial 1/Background_01.zip).*
+*Note that you can download all those files from [here](Tutorial%201/Background_01.zip).*
 
 Now we´re ready to make our first **atlas**. Each  atlas will contain all the graphic elements for the scene. The engine will extract them when needed.
 

@@ -5,7 +5,7 @@ Previous tutorials:
 + *[Read the Part 1](Starting-with-Blade-Engine-Tutorial-1)*
 + *[Read the Part 2](Starting-with-Blade-Engine-Tutorial-2)*
 
-*You can download the full project created in this tutorial from [here](Tutorial 3/tutorial3.zip).*
+*You can download the full project created in this tutorial from [here](Tutorial%203/tutorial3.zip).*
 
 --
 
@@ -18,7 +18,7 @@ As we stablished earlier, normally the screen size will be 1920 x 1080, with a m
 This could be useful in order to make the character walk around the scene or to achieve some nice cinematic effects, very useful for intros where a camera pan is needed.
 So, guess what? we’re learning some tricks about cameras during this tutorial.
 
-First things first, download the complete set of images for this tutorial from the [following link](Tutorial 3/tutorial_images.zip) and unzip it.
+First things first, download the complete set of images for this tutorial from the [following link](Tutorial%203/tutorial_images.zip) and unzip it.
 
 Then create a new project for this tutorial and call it **Moonlightning**. We’re going to use a large background this time, so add an atlas, name it beach_background and use the **beach_large_background.jpg** image from the files supplied.
 
