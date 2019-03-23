@@ -1,6 +1,6 @@
 ## Download and Install
 
-To download the latest version of the editor, go to the [release page](https://bladecoder.github.io/bladecoder-adventure-engine/) on Github and download the `adventure-editor-x.x.x.zip`.
+To download the latest version of the editor, go to the [release page](https://github.com/bladecoder/bladecoder-adventure-engine/releases/latest) on Github and download the `adventure-editor-x.x.x.zip`.
 
 To run the editor, you need the Java JDK installed in your computer. You can download the **Java JDK** installer from [here](https://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
