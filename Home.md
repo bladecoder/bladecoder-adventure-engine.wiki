@@ -24,7 +24,7 @@ A forum has been created to share ideas and question with the community:
 The Aventure Editor is a full featured editor to create adventure games. You can create games that runs in Desktop (Windows, Linux, MacOS), Android and IOS with minimal effort.
 
 The Adventure Composer will create a game based in the [LibGdx](http://libgdx.badlogicgames.com/) framework.
-
+* [[Download, Install and Run]]
 * [[The Adventure]]
   - Project structure
   - Working with assets
