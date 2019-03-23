@@ -6,4 +6,4 @@ To run the editor, you need the Java JDK installed on your computer. You can dow
 
 ## Running
 
-Uncompress the `adventure-editor-x.x.x.zip` file, in the `bin` folder click on the `adventure-editor` file if you are in Mac or Linux, click in the `adventure-editor.bat` if you are in Windows.
+Uncompress the `adventure-editor-x.x.x.zip` file. In the `bin` folder, click on the `adventure-editor` file if your OS is MacOS or Linux, click in the `adventure-editor.bat` for Windows.
